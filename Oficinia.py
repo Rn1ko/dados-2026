@@ -19,23 +19,34 @@ def cadastro_veiculo():
 
 def listar_servicos():
     cadastro_servico(servicos)
-    #vou chamar a função de cadastro de serviço
-    # cadastro_servico() // tenho que passar a varivel provavel = 
+    busca_carro = input("Digite a placa do carro sem o ' - ' : ").upper()
+    placa_consta = False
+    for i in servicos:
+        if i["placa"] == busca_carro.upper():
+            placa_consta = True 
+            break
+    if placa_consta == True:
+        print("\n----- DADOS DO VEICULO ------")
+        for c,v in cadastro_servico.items():
+            print(f"{c}: {v}")
+    else:
+        print("Placa não encontrada!")
+       
+def listar_veiculos():
+
     print()
 
-def listar_veiculos():
-    finalizar_servico()
-    busca_carro = input("Digite a placa do carro sem o ' - ' : ") # localizar o carro pela placa 
-        if #alterar o status para finalizado 
+def finalizar_servico():
+  
+        
+        
+        #alterar o status para finalizado 
     # // verificar se realmente está em andamento
     #Finalizar:
     #registar data da conclusão
     #atualizar o faturamento
     #exibir msg de concluito
     # // garantir que não seja possivel concluir ao concluido
-    print()
-
-def finalizar_servico():
     print()
 
 def faturamento():
