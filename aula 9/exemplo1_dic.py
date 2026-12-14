@@ -25,10 +25,10 @@ print(aluno2)
 # print(aluno['idade']) ## o [] é para imprimir algo expecifico
 
 #for a in aluno.values(): ## usando values 
-#    print(f'{a}')
+#   print(f'{a}')
 
 #for valor in aluno.items():
 #   print(valor)
 
-# for nome, curso in aluno.items(): ## usando items
-#    print(nome, curso)
+for nome, curso in aluno.items(): ## usando items
+    print(nome, curso)

@@ -4,7 +4,6 @@
 
 #numeros = [10,20,40,50,60,70,80,90,100]
 
-
 j = 0 
 numeros = []
 num = int(input("Digite 10 números: "))
